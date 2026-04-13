@@ -12,7 +12,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 - 🎓 MSc in Artificial Intelligence @ University of Limerick  
 - 🔬 Research Intern @ BDS Group (LERO)  
@@ -22,7 +22,7 @@
 
 ---
 
-## 🧠 Current Focus
+## Current Focus
 
 - 🔹 Diffusion Models (DiffWave, NU-Wave2, Time-Series SR)  
 - 🔹 MLOps
@@ -31,7 +31,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,js,ts,react,nodejs,fastapi,mongodb,postgres,git,docker" />
@@ -39,7 +39,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🔹 PortfolioPulse AI (Fintech Agent)
 - AI-powered portfolio intelligence system  
@@ -49,7 +49,7 @@
 ---
 
 
-## 🌐 Connect with Me
+## Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/swaraj-kadam1/">LinkedIn</a> • 
